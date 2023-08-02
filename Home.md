@@ -14,7 +14,7 @@ https://journals.lww.com/intjrehabilres/Abstract/9900/Data_mining_versus_manual_
 
 For those new to running Python code in Windows, the following notes may be helpful: <https://github.com/ceilbeck/key_wd_PDF_search/blob/main/Run_Python_Prog_in_Windows.pdf>.
 
-The code itself is discussed briefly in <https://github.com/ceilbeck/
+The code itself is discussed briefly in <https://github.com/ceilbeck/blob/main/Python_notes>.
 
 Comments welcome!
 
