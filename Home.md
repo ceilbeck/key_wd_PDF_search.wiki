@@ -9,7 +9,6 @@ Data mining versus manual screening to select papers for inclusion in systematic
 
 Ierardi, Elena; Eilbeck, J. Chris; van Wijck, Frederike; Ali, Myzoon; Coupar, Fiona.
 **International Journal of Rehabilitation Research** :46(3):p 284-292, September 2023 
-(https://journals.lww.com/intjrehabilres/pages/currenttoc.aspx)
 
 https://journals.lww.com/intjrehabilres/Abstract/9900/Data_mining_versus_manual_screening_to_select.68.aspx
 
